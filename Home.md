@@ -15,3 +15,5 @@ https://forum-raspberrypi.de/forum/thread/13144-projekt-jukebox4kids-jukebox-fue
   - http://www.watterott.com/de/125Khz-RFID-Empfaenger-Modul
   - http://wiki.seeed.cc/125Khz_RFID_module-UART/
   - https://www.reichelt.de/DEBO-RFID-RC522/3/index.html?ACTION=3&LA=514&ARTICLE=192147 (Teurer Karten)
+- LCD Display
+  - TODO
