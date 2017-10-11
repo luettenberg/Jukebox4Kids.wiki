@@ -17,3 +17,6 @@ https://forum-raspberrypi.de/forum/thread/13144-projekt-jukebox4kids-jukebox-fue
   - https://www.reichelt.de/DEBO-RFID-RC522/3/index.html?ACTION=3&LA=514&ARTICLE=192147 (Teurer Karten)
 - LCD Display
   - TODO
+
+# Software
+Min Raspberry Image + [mopidy](https://www.mopidy.com)
