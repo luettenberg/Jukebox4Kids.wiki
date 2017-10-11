@@ -1,1 +1,5 @@
-Welcome to the Jukebox4Kids wiki!
+# Teileliste
+
+
+- Amplifier:
+https://www.adafruit.com/product/3006
