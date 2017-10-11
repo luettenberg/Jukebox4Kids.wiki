@@ -12,6 +12,5 @@ https://forum-raspberrypi.de/forum/thread/13144-projekt-jukebox4kids-jukebox-fue
 - Powerbank: TODO (sollte passiven Modus bei Schaltung in Reihe können)
 - Arcade Button (bestellt)
 - RFID TODO
-  - 
   - http://wiki.seeed.cc/125Khz_RFID_module-UART/
   - https://www.reichelt.de/DEBO-RFID-RC522/3/index.html?ACTION=3&LA=514&ARTICLE=192147 (Teurer Karten)
