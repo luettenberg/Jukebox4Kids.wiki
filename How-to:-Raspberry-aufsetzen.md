@@ -1,0 +1,23 @@
+1. Raspbian Stretch light image runterladen von https://www.raspberrypi.org/downloads/raspbian/
+2. Etcher runterladen von https://etcher.io/
+3. Etcher starten, flashen
+4. auf der SD Karte config.txt öffnen:
+ * dtoverlay=hifiberry-amp hinzufügen 
+ * dtparam=audio=on auskommentieren
+ * dtparam=spi=on
+ * dtoverlay=spi-bcm2708
+6. im root verzeichnis der boot partition eine datei 'ssh.txt' erstellen
+5. SD Karte in den Raspberry stecken
+6. Raspberry mit LAN Verbinden und IP Adresse ermitteln (fritz.box, speedport.ip etc)
+7. putty runterladen und verbinden (BN: pi, pw: raspberry)
+8. WLAN konfigurieren:
+sudo nano /etc/wpa_supplicant/wpa_supplicant.conf ergänzen um
+```bash
+network {
+        ssid="MySSID"
+        psk="MyPassword"
+}
+```
+
+
+Testen des HiFi Berry: speaker-test -D hifiberry -c 2
