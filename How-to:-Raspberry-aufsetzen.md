@@ -26,7 +26,7 @@ network={
 
 
 9.Mopidy installieren wie (https://docs.mopidy.com/en/latest/installation/debian/#debian-install) jessy durch stretch ersetzen
-10. sudo apt-get install mopidy-spotify (https://github.com/mopidy/mopidy-spotify)
+10. sudo apt-get install mopidy mopidy-spotify (https://github.com/mopidy/mopidy-spotify)
 
 
 Testen des HiFi Berry: speaker-test -D hifiberry -c 2
