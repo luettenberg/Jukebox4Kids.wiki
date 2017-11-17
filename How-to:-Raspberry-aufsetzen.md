@@ -13,7 +13,7 @@
 8. WLAN konfigurieren:
 sudo nano /etc/wpa_supplicant/wpa_supplicant.conf ergänzen um
 ```bash
-network {
+network={
         ssid="MySSID"
         psk="MyPassword"
 }
