@@ -18,6 +18,14 @@ network={
         psk="MyPassword"
 }
 ```
+7. sudo apt-get update
+8. sudo apt-get upgrade 
+9. sudo apt-get install:
+ * git
+ * python-dev
+
+
+9.Mopidy installieren wie (https://docs.mopidy.com/en/latest/installation/debian/#debian-install) jessy durch stretch ersetzen
 
 
 Testen des HiFi Berry: speaker-test -D hifiberry -c 2
