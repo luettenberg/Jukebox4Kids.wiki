@@ -31,7 +31,7 @@ network={
 
 Testen des HiFi Berry: speaker-test -D hifiberry -c 2
 
-11. Display in Betrieb nehmen
+## Display in Betrieb nehmen
  -  Execute: sudo apt-get install i2c-tools i2c-dev python-imaging
  -  Add following to /etc/modules 
 ```bash
