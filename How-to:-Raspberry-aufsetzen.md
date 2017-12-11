@@ -44,7 +44,10 @@ dtparam=i2c_arm=on
 dtparam=i2c1=on
 ```
  - Reboot
- - For testing use examples in `git clone https://github.com/adafruit/Adafruit_Python_SSD1306.git`
+
+Links:
+* https://github.com/adafruit/Adafruit_Python_SSD1306.git
+* https://webnist.de/i2c-oled-display-mit-python-am-raspberrypi/
 
 
 
