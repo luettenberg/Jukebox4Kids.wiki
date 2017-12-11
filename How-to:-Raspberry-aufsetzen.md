@@ -32,20 +32,28 @@ network={
 Testen des HiFi Berry: speaker-test -D hifiberry -c 2
 
 ## Display in Betrieb nehmen
- -  Execute: sudo apt-get install i2c-tools i2c-dev python-imaging
- -  Add following to /etc/modules 
+### Anschluss
+In diesem Projekt wird das Display mittels I2C Bus angeschlossen. Dazu kann das Display wie folgt an den Raspberry angeschlossen werden:
+GND -> Port 6, 9, 14, 20, 25, 30, 34, 39
+VCC -> Port 1 oder 17 (3,3V)
+SCL -> Port 5
+SDA -> Port 3
+
+### Installation
+1. Execute: sudo apt-get install i2c-tools i2c-dev python-imaging
+2. Add following to /etc/modules 
 ```bash
 i2c-bcm2708
 i2c-dev
 ```
- -  Add following to /boot/config.txt 
+3. Add following to /boot/config.txt 
 ```bash
 dtparam=i2c_arm=on
 dtparam=i2c1=on
 ```
- - Reboot
+4. Reboot
 
-Links:
+### Links:
 * https://github.com/adafruit/Adafruit_Python_SSD1306.git
 * https://webnist.de/i2c-oled-display-mit-python-am-raspberrypi/
 
