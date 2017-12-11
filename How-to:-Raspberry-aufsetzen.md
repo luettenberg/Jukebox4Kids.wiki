@@ -30,3 +30,17 @@ network={
 
 
 Testen des HiFi Berry: speaker-test -D hifiberry -c 2
+
+11. Display in Betrieb nehmen
+ -  Execute: sudo apt-get install i2c-tools i2c-dev python-imaging
+ -  Add following to /etc/modules 
+`i2c-bcm2708
+i2c-dev`
+ -  Add following to /boot/config.txt 
+`dtparam=i2c_arm=on
+dtparam=i2c1=on`
+ - Reboot
+ - For testing use examples in `git clone https://github.com/adafruit/Adafruit_Python_SSD1306.git`
+
+
+
