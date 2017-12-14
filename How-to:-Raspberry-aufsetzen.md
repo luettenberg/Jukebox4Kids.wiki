@@ -21,25 +21,56 @@ Sowie folgendes **auskommentieren**
 
 
 ## Basiseinrichtung
-1. WLAN konfigurieren durch hinzufügen in der Datei /etc/wpa_supplicant/wpa_supplicant.conf
+###WLAN
+WLAN konfigurieren durch hinzufügen in der Datei /etc/wpa_supplicant/wpa_supplicant.conf
 ```bash
 network={
         ssid="MySSID"
         psk="MyPassword"
 }
 ```
-2. Standard Pakete installieren
+### Basis Pakete installieren
 ```bash
 sudo apt-get install git \
   python-dev \
   python-pip
 ```
+### Audio einrichten
+1. Editor /etc/asound.conf
+```bash
+pcm.!default{
+# type hw card 0
+  type plug
+  slave.pcm "hifiberry"
+}
+ctl.!default{
+ type hw card 0
+}
+pcm.hifiberry{
+ type softvol
+ slave.pcm "plughw:0"
+ control.name "Master"
+ control.card 0
+}
+```
+2. Testen des HiFi Berry: 
+```
+bash speaker-test -D hifiberry -c 2
+```
+Links:
+ - https://support.hifiberry.com/hc/en-us/articles/205377202-Adding-software-volume-control
+## Mopidy einrichten
+### Installation
+ Mopidy installieren wie (https://docs.mopidy.com/en/latest/installation/debian/#debian-install) jessy durch stretch ersetzen
+ ```bash
+sudo apt-get install mopidy \
+               mopidy-spotify
+```
+Links:
+ - https://docs.mopidy.com/en/latest/installation/debian/#debian-install
+ - https://github.com/mopidy/mopidy-spotify
 
-## Medien Player einrichten 
-1. Mopidy installieren wie (https://docs.mopidy.com/en/latest/installation/debian/#debian-install) jessy durch stretch ersetzen
-2. sudo apt-get install mopidy mopidy-spotify (https://github.com/mopidy/mopidy-spotify)
-3. Testen des HiFi Berry: speaker-test -D hifiberry -c 2
-4. ALSAMixer für Mopidy installieren
+### ALSAMixer für Mopidy installieren
 ```bash
 pip install Mopidy-ALSAMixer
 ```
