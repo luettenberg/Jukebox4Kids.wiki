@@ -31,14 +31,31 @@ network={
 2. Standard Pakete installieren
 ```bash
 sudo apt-get install git \
-  python-dev
+  python-dev \
+  python-pip
 ```
 
 ## Medien Player einrichten 
 1. Mopidy installieren wie (https://docs.mopidy.com/en/latest/installation/debian/#debian-install) jessy durch stretch ersetzen
 2. sudo apt-get install mopidy mopidy-spotify (https://github.com/mopidy/mopidy-spotify)
 3. Testen des HiFi Berry: speaker-test -D hifiberry -c 2
+4. ALSAMixer für Mopidy installieren
+```bash
+pip install Mopidy-ALSAMixer
+```
+Konfiguration `/etc/mopidy/mopidy.conf` um folgendes erweitern:
+```bash
+[audio]
+mixer = alsamixer
 
+[alsamixer]
+card = 0
+control = Master
+min_volume = 0
+max_volume = 100
+volume_scale = cubic
+```
+Mopidy neustarten
 ## Display in Betrieb nehmen
 ### Anschluss
 In diesem Projekt wird das Display mittels I2C Bus angeschlossen. Dazu kann das Display wie folgt an den Raspberry angeschlossen werden:
