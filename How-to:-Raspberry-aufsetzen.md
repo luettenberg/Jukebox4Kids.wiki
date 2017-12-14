@@ -21,7 +21,7 @@ Sowie folgendes **auskommentieren**
 
 
 ## Basiseinrichtung
-###WLAN
+### WLAN
 WLAN konfigurieren durch hinzufügen in der Datei /etc/wpa_supplicant/wpa_supplicant.conf
 ```bash
 network={
