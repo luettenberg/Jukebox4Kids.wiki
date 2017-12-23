@@ -12,7 +12,7 @@
 2.  Move to Softwareprojekt `cd /opt/Jukebox4kids`
 3.  Start playlist-control manual `pyhton playlist-control.py`
 4.  Use new RFID-Tag and copy log-output with RFID uuid and exit programm (CTRL-C)
-5.  Edit /opt/Jukebox4kids/playlist.txt and add copied RFID uuid to newline and add playlist name (uuid=playlist)
+5.  Edit `nano /opt/Jukebox4kids/playlist.txt` and add copied RFID uuid to newline and add playlist name (uuid=playlist)
 4.  Start Service for playlist handling `systemctl start jukebox4kids.playlist.service`
 
 
